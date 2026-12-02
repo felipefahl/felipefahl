@@ -1,12 +1,13 @@
-## 👨🏻‍💻 Olá! 
+# Felipe Fahl Nicolau
 
-Me chamo Felipe Fahl Nicolau.
-Sou dev Back-End desde 2010 e me aventuro no Front-End sempre que posso, como poderão ver aqui no meu repo.
+Full-stack software engineer (.NET and React) based in Porto, Portugal, with 15+ years of .NET.
 
-Fiquem a vontade!
+I build backend systems with C#, Azure and DDD, mostly in payments and payroll. I use Claude Code and GitHub Copilot every day and always check what the AI produces.
 
-Passo meu tempo livre cuidando de meus cactos (🌵) e minhas pimentas (🌱), gosto muito de ver series (📺), escutar músicas (🎵), treinar (🏋🏼‍♂️) e assistir filmes (🎞)
+- Site: [felipefahl.dev](https://felipefahl.dev)
+- LinkedIn: [Felipe Fahl Nicolau](https://www.linkedin.com/in/felipe-fahl-nicolau-2a27a426/)
 
-👋 Meu linkedin 
+## Projects
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/felipefialho)](https://www.linkedin.com/in/felipe-fahl-nicolau-2a27a426/)
+- [codescope](https://github.com/felipefahl/codescope): local Sourcegraph-style code search and git browser for all your repos. PowerShell and vanilla JS, no build.
+- [felipefahl-dev](https://github.com/felipefahl/felipefahl-dev): source of [felipefahl.dev](https://felipefahl.dev).
