@@ -5,7 +5,7 @@ Full-stack software engineer (.NET and React) based in Porto, Portugal, with 15+
 I build backend systems with C#, Azure and DDD, mostly in payments and payroll. I use Claude Code and GitHub Copilot every day and always check what the AI produces.
 
 - Site: [felipefahl.dev](https://felipefahl.dev)
-- LinkedIn: [Felipe Fahl Nicolau](https://www.linkedin.com/in/felipe-fahl-nicolau-2a27a426/)
+- LinkedIn: [Felipe Fahl Nicolau](https://www.linkedin.com/in/felipe-fahl-nicolau/)
 
 ## Projects
 
